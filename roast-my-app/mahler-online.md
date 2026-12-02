@@ -20,9 +20,11 @@
 
 
 ## Martin
+(sorry, derzeit sehr unsortiert, vielleicht wird das noch was)
 
 * Auf der Startseite ist: https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/performances-search.html verlinkt, aber irgendwie gelingt mir das nicht über das Menü
 * Warum keine zugängliche Personenliste? Und andere Entitäten?
 * https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/GMW_011.html#genesis hier sind unterschiedliche Schriftgrößen beim Text "Achtung: Die Werkgenese zu diesem Datensatz wurde noch nicht freigeschaltet. Eine Liste der Aktualisierungen finden Sie unter Aktuelles" wenn man auf "Entstehung" und "Quellen" geht
 * Warum hier kein Vorname, sondern "Frau": https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/C-000685.html wenn die Mutter von Anna von Mildenburg Vorname hat? https://bahr.univie.ac.at/sites/all/stammbaum/languages/de/persons/Person_40879614.html
 * Heißt der Menüpunkt "Forschung" nicht, dass alles andere keine "Forschung" ist? Wie ist der qualitative Unterschied zu benennen, was Forschung und was Projekt ist?
+* https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/CE-00028.html warum sind die Belege für Aufführungen im Kalender und nicht bei der Ereignisseite? Ich würde es eher umgekehrt machen: im Kalender ist es als Information für mich eher überflüssig. Dafür wäre eine Aufstellung, welche Quelle wie viele Einträge hält, vielleicht interessant
