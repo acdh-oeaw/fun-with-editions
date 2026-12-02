@@ -16,6 +16,10 @@ collections of useful things to discuss/teach in our team
 
 ## Sessions
 
+### Roast my App ["Mahler-Online"](roast-my-app/mahler-online.md)
+
+2026-12-03
+
 ### Roast my App ["Die Insel"](roast-my-app/insel.md)
 
 2026-11-19
