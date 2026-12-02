@@ -17,3 +17,11 @@
 
 * nicht alle Einstiegspunkte der Landing-Page finden sich im Nav-Menü?, z.B. Diskographie
 * nested drop-down lists angeblich nicht gut
+
+
+## Martin
+
+* Auf der Startseite ist: https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/performances-search.html verlinkt, aber irgendwie gelingt mir das nicht über das Menü
+* Warum keine zugängliche Personenliste? Und andere Entitäten?
+* https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/GMW_011.html#genesis hier sind unterschiedliche Schriftgrößen beim Text "Achtung: Die Werkgenese zu diesem Datensatz wurde noch nicht freigeschaltet. Eine Liste der Aktualisierungen finden Sie unter Aktuelles" wenn man auf "Entstehung" und "Quellen" geht
+* Warum hier kein Vorname, sondern "Frau": https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/C-000685.html wenn die Mutter von Anna von Mildenburg Vorname hat? https://bahr.univie.ac.at/sites/all/stammbaum/languages/de/persons/Person_40879614.html
