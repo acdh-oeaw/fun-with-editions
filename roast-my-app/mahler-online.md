@@ -29,3 +29,23 @@
 * Heißt der Menüpunkt "Forschung" nicht, dass alles andere keine "Forschung" ist? Wie ist der qualitative Unterschied zu benennen, was Forschung und was Projekt ist?
 * https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/CE-00028.html warum sind die Belege für Aufführungen im Kalender als Buttons und nicht bei der Ereignisseite? Ich würde es evtl. aus dem Kalender entfernen, da ist als Information für mich überflüssig. Dafür wäre eine Aufstellung, welche Quelle wie viele Einträge hält, vielleicht interessant?
 * Ich würde die Quellen auch anders sortieren. Während Belege in Tageszeitungen für die Forschung wichtig sein können, sind Sekundärbelege eher für die Edition von Interesse. Also würde ich vielleicht so etwas wie chronologische Sortierung der Belege machen – dann stehen die Tageszeitungen immer vorne
+
+
+
+## Fernando
+
+### Warnhinweise
+* Warnhinweise wie `Achtung: Da bisher nicht alle Datensätze freigeschaltet wurden …` haben mir sehr gut gefallen, da es für Nutzer nicht immer selbstverständlich ist, dass es sich um Work in Progress handelt.
+
+### Bugs
+
+* Leerer Bulletpoint: https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/GMW_037.html#performances
+* Bild wird nicht vollständig dargestellt: https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/works-introduction.html
+
+### Verschiedenes
+
+* Footer: altes ACDH-Logo.
+* Team: Abstand zwischen der schließenden Klammer und der folgenden Zahl `(+43 1)5`.
+* Registerkartei: Bei mehrsprachigen Werten wäre ein Trennzeichen zwischen den Übersetzungen sinnvoll, z. B. `Geburtsort Kalischt | Kalište`.
+* performances-about: Uneinheitliche Begriffe, bzw. Deutsch im Fließtext und Englisch in der Liste (`Kooperationspartner*innen` vs. `Cooperating Partners`).
+* Werk → Literatur & Zitation: Bei leeren Abschnitten könnte die Seite vielleicht besser aussehen, wenn keine Überschrift angezeigt würde, z. B. bei Literatur: https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/GMW_002.html#literatur
