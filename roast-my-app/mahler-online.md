@@ -61,3 +61,4 @@
 
 * ich würde gerne direkt zum Digitalisat kommen bzw. auf https://www.digital.wienbibliothek.at/urn/urn:nbn:at:AT-WBR-1142097 und mich nicht mehrfach klicken [Mahler-Seite](https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/C-000448.html) und dann auf https://search.wienbibliothek.at/primo-explore/fulldisplay?docid=WBR_alma2191826570004516&context=L&adaptor=Local%20Search%20Engine&vid=WBR&lang=de_DE&search_scope=default_scope&tab=gesamtbestand&query=addsrcrid,exact,AC16020336 und jeweils den Link suchen. Via IIIF-einbinden? 
 * Alice Verti steht 2x, 1x bei IBK, 1x bei ehemaligen MAs
+* Font: Antiga wirkt mir sehr schmal, besonders lange Namen sind schlecht lesbar zb. Internationale Gusti Mahler Gesellschaft / KUG; vielleicht eine ruhigere Serifenschrift für ZWischenüberschriften wählen? 
