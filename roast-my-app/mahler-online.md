@@ -2,6 +2,10 @@
 
 ## Feedback Peter
 
+### allgemein
+
+super schöne Seite, super viele Inhalte! Jammern auf sehr hohem Niveau!
+
 ### how to quote
 
 * fehlt auf Startseite
@@ -17,6 +21,10 @@
 
 * nicht alle Einstiegspunkte der Landing-Page finden sich im Nav-Menü?, z.B. Diskographie
 * nested drop-down lists angeblich nicht gut
+
+### missing conent
+
+* Aufführung [gefunden](https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/performances-search.html?mahler-performances%5BrefinementList%5D%5Bensembles%5D%5B0%5D=Chor%20des%20Wiener%20Volksbildungshauses) -> klick auf link zur Detail View -> [empty tab](https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/GMW_030.html#performances) 
 
 
 ## Martin
