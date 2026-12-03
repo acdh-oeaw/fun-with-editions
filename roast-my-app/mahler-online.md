@@ -52,4 +52,5 @@
 
 ## Timo
 
-* https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/conductingEvents-about.html returns 404
+* https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/conductingEvents-about.html returns 404 (perhaps mark link as inactive?)
+* in the letter search, if I click "Weitere" below "Empfänger" in the left-hand column, the pop-up opens; if I then click "M", I get the correct recipient names; if I then click on any of them, the correct letters get selected in the background, BUT I get taken back to the "Alle" tab of the pop-up, which seems unwarranted to me as a user - instead I feel this should wait for me to do navigate either back to "Alle" or close the pop-up
