@@ -42,6 +42,7 @@ super schöne Seite, super viele Inhalte! Jammern auf sehr hohem Niveau!
 * <https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/CE-00028.html> warum sind die Belege für Aufführungen im Kalender als Buttons und nicht bei der Ereignisseite? Ich würde es evtl. aus dem Kalender entfernen, da ist als Information für mich überflüssig. Dafür wäre eine Aufstellung, welche Quelle wie viele Einträge hält, vielleicht interessant?
 * Ich würde die Quellen auch anders sortieren. Während Belege in Tageszeitungen für die Forschung wichtig sein können, sind Sekundärbelege eher für die Edition von Interesse. Also würde ich vielleicht so etwas wie chronologische Sortierung der Belege machen – dann stehen die Tageszeitungen immer vorne
 * Kalender Startjahr 1900
+* Brief / Korrespondenzstücke
 
 ## Fernando
 
