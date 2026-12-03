@@ -56,3 +56,8 @@
 * in the letter search, if I click "Weitere" below "Empfänger" in the left-hand column, the pop-up opens; if I then click "M", I get the correct recipient names; if I then click on any of them, the correct letters get selected in the background, BUT I get taken back to the "Alle" tap of the pop-up, which seems unwarranted to me as a user - instead I feel this should wait for me to do navigate either back to "Alle" or close the pop-up
 * a11y problems for keyboard users: drop-down menu under "Forschung" on start page cannot be navigated via the keyboard, the focus gets stuck on "Aktuelles"
 * **audio player on start page is great**: accessibility for visually impaired users (I didn't use a screen reader, but looked at the aria labels) includes announcing things like position "1:23 von 7:18" and "57 Prozent" volume; PLUS: on my Android device, I get a state-of-the-art sound player on my lock screen!
+
+## Angelika
+
+* ich würde gerne direkt zum Digitalisat kommen bzw. auf https://www.digital.wienbibliothek.at/urn/urn:nbn:at:AT-WBR-1142097 und mich nicht mehrfach klicken [Mahler-Seite](https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/C-000448.html) und dann auf https://search.wienbibliothek.at/primo-explore/fulldisplay?docid=WBR_alma2191826570004516&context=L&adaptor=Local%20Search%20Engine&vid=WBR&lang=de_DE&search_scope=default_scope&tab=gesamtbestand&query=addsrcrid,exact,AC16020336 und jeweils den Link suchen. Via IIIF-einbinden? 
+* Alice Verti steht 2x, 1x bei IBK, 1x bei ehemaligen MAs
