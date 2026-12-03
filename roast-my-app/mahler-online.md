@@ -58,7 +58,7 @@ super schöne Seite, super viele Inhalte! Jammern auf sehr hohem Niveau!
 ### Verschiedenes
 
 * Footer: altes ACDH-Logo.
-* Team: Abstand zwischen der schließenden Klammer und der folgenden Zahl `(+43 1)5`. https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/team.html
+* ~~Team: Abstand zwischen der schließenden Klammer und der folgenden Zahl `(+43 1)5`. https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/team.html~~
 * Registerkartei: Bei mehrsprachigen Werten wäre ein Trennzeichen zwischen den Übersetzungen sinnvoll, z. B. `Geburtsort Kalischt | Kalište`. https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/P-00475.html
 * performances-about: Uneinheitliche Begriffe, bzw. Deutsch im Fließtext und Englisch in der Liste (`Kooperationspartner*innen` vs. `Cooperating Partners`). https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/performances-about.html
 * Werk → Literatur & Zitation: Bei leeren Abschnitten könnte die Seite vielleicht besser aussehen, wenn keine Überschrift angezeigt würde, z. B. bei Literatur: <https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/GMW_002.html#literatur>
