@@ -54,4 +54,5 @@
 
 * https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/conductingEvents-about.html returns 404 (perhaps mark link as inactive?)
 * in the letter search, if I click "Weitere" below "Empfänger" in the left-hand column, the pop-up opens; if I then click "M", I get the correct recipient names; if I then click on any of them, the correct letters get selected in the background, BUT I get taken back to the "Alle" tap of the pop-up, which seems unwarranted to me as a user - instead I feel this should wait for me to do navigate either back to "Alle" or close the pop-up
-* a11y problems for keyboard users: drop-down menu under "Forschung" on start page cannot be navigated via the keyboard, the focus gets stuck on "Aktuelles" 
+* a11y problems for keyboard users: drop-down menu under "Forschung" on start page cannot be navigated via the keyboard, the focus gets stuck on "Aktuelles"
+* **audio player on start page is great**: accessibility for visually impaired users (I didn't use a screen reader, but looked at the aria labels) includes announcing things like position "1:23 von 7:18" and "57 Prozent" volume; PLUS: on my Android device, I get a state-of-the-art sound player on my lock screen!
