@@ -52,7 +52,7 @@ super schöne Seite, super viele Inhalte! Jammern auf sehr hohem Niveau!
 
 ### Bugs
 
-* Leerer Bulletpoint: <https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/GMW_037.html#performances>
+* ~~Leerer Bulletpoint: <https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/GMW_037.html#performances>~~
 * Bild wird nicht vollständig dargestellt: <https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/works-introduction.html>
 
 ### Verschiedenes
