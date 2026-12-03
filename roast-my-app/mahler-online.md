@@ -49,3 +49,7 @@
 * Registerkartei: Bei mehrsprachigen Werten wäre ein Trennzeichen zwischen den Übersetzungen sinnvoll, z. B. `Geburtsort Kalischt | Kalište`.
 * performances-about: Uneinheitliche Begriffe, bzw. Deutsch im Fließtext und Englisch in der Liste (`Kooperationspartner*innen` vs. `Cooperating Partners`).
 * Werk → Literatur & Zitation: Bei leeren Abschnitten könnte die Seite vielleicht besser aussehen, wenn keine Überschrift angezeigt würde, z. B. bei Literatur: https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/GMW_002.html#literatur
+
+## Timo
+
+* https://acdh-ch.pages.oeaw.ac.at/muwi/mahler-mei/mahler-wv-static/conductingEvents-about.html returns 404
